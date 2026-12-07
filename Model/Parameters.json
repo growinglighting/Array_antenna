@@ -1,0 +1,60 @@
+{
+    "parameters": [
+        {
+            "expr": "110",
+            "name": "lx",
+            "value": "110"
+        },
+        {
+            "expr": "70",
+            "name": "ly",
+            "value": "70"
+        },
+        {
+            "expr": "1.5",
+            "name": "ts",
+            "value": "1.5"
+        },
+        {
+            "expr": "3.18",
+            "name": "w1",
+            "value": "3.18"
+        },
+        {
+            "expr": "10",
+            "name": "l1",
+            "value": "10"
+        },
+        {
+            "expr": "0.035",
+            "name": "tm",
+            "value": "0.035"
+        },
+        {
+            "expr": "22.5+w",
+            "name": "lt",
+            "value": "62.02"
+        },
+        {
+            "expr": "0.8",
+            "name": "w2",
+            "value": "0.8"
+        },
+        {
+            "expr": "15",
+            "name": "l2",
+            "value": "15"
+        },
+        {
+            "expr": "39.52",
+            "name": "w",
+            "value": "39.52"
+        },
+        {
+            "expr": "31.03",
+            "name": "l",
+            "value": "31.03"
+        }
+    ],
+    "version": 1
+}
